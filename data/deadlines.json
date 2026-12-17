@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:04:01+09:00",
+  "generatedAt": "2026-12-17T14:51:38+09:00",
   "status": "partial",
   "checkedSources": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "company": "アビームコンサルティング",
-      "status": "blocked_or_robots"
+      "status": "failed"
     },
     {
       "company": "富士通",
