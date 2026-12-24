@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T03:59:54+09:00",
+  "generatedAt": "2026-12-24T15:03:22+09:00",
   "status": "partial",
   "checkedSources": [
     {
@@ -32,7 +32,8 @@
     },
     {
       "company": "電通総研テクノロジー",
-      "status": "blocked_or_robots"
+      "status": "ok",
+      "found": 0
     },
     {
       "company": "CTC（伊藤忠テクノソリューションズ）",
